@@ -3,8 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest">下载最新版 holo-pixel.zip</a> ·
-  <a href="#直接导入-dsh-go">导入步骤</a> ·
+  <a href="../../releases/latest">下载最新版（DSH-Go / 通用包）</a> ·
+  <a href="#直接导入-dsh-go">DSH-Go 导入</a> ·
+  <a href="#通用多平台素材包">通用素材包</a> ·
   <a href="#全套-15-组动作清单">15 组状态清单</a> ·
   <a href="#主题规格与校验">规格校验</a>
 </p>
@@ -22,6 +23,18 @@
 3. 选中 `holo-pixel.zip` 完成导入。
 
 > 压缩包根目录已直接平铺 `pack.json` 与 15 张精灵表 PNG，请勿在外面多套一层文件夹。
+
+## 通用多平台素材包
+
+除了 DSH-Go 专用包外，[Releases](../../releases/latest) 同时提供全平台通用的 **`holo-pixel-universal.zip`**（`1.17 MB`，275 个文件），可直接用于 OBS 直播挂件、Wallpaper Engine、Rainmeter、网页 / Electron 桌宠、`clawd-on-desk`、Aseprite、Godot / Unity / Phaser 或二次开发：
+
+| 目录 / 文件 | 内容与规格 | 推荐用途 |
+| --- | --- | --- |
+| `gif_4x/*.gif` | 15 个 `232×224` 4× 锐利透明 GIF（65 色无损全局色板，`disposal=2` 无残影） | OBS、Wallpaper Engine、Rainmeter、网页挂件、表情包 |
+| `apng_4x/*.apng` | 15 个 `232×224` 4× 无损真彩透明 APNG | 浏览器 / Electron 桌宠、`clawd-on-desk` |
+| `spritesheets_1x/` | 1× 总图集 `holo_atlas.png` + 标准 Aseprite `holo_atlas.json` + 15 张横向帧条 | Aseprite、Godot、Unity、Phaser、PixiJS |
+| `frames_1x/<state>/*.png` | 226 张 1× 原生 `58×56` 干净透明逐帧 PNG | 自定义桌宠引擎、二次制作 |
+| `manifest.json` + `USAGE.md` | 完整结构化元信息（帧率、循环、底边锚点 `y=52`）与使用说明 | 程序化加载 |
 
 ## 为什么这套像素包贴合 DSH-Go
 
